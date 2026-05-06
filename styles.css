@@ -1,0 +1,14 @@
+:root { --green:#0b5f2a; --dark:#0b2f1d; --gold:#d5af3f; --bg:#f7f8f6; }
+body{font-family:Arial,sans-serif;margin:0;line-height:1.5;background:var(--bg);color:#102018}
+nav{display:flex;gap:1rem;align-items:center;padding:1rem;background:var(--dark);position:sticky;top:0}
+nav a{color:white;text-decoration:none} .logo{font-weight:700;margin-right:auto}
+main{max-width:1100px;margin:auto;padding:1rem}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:1.2rem;align-items:center;background:linear-gradient(135deg,#0e6a30,#0d3f1f);color:#fff;padding:1.5rem;border-radius:18px}
+.hero img{max-width:100%;height:auto;border-radius:12px}
+.btn{display:inline-block;background:var(--gold);color:#1a1a1a;padding:.7rem 1rem;border-radius:999px;text-decoration:none;font-weight:700}
+.btn.alt{background:transparent;border:2px solid #fff;color:#fff}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+article, section{background:#fff;padding:1rem;border-radius:10px;margin:1rem 0}
+.cta-block{text-align:center;background:var(--dark);color:#fff}
+footer{padding:1rem;text-align:center}
+@media (max-width: 800px){.hero,.cards{grid-template-columns:1fr}}
